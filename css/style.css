@@ -190,3 +190,5 @@ footer { border-top: 1.5px solid var(--ink); margin-top: 5.5rem; }
   .hero { padding-top: 3rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero mark { animation: none; } }
+a.price { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; font-size: 20px; font-stretch: 85%; }
+a.price:hover { background: #ffe14a; }
