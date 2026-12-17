@@ -192,3 +192,11 @@ footer { border-top: 1.5px solid var(--ink); margin-top: 5.5rem; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero mark { animation: none; } }
 a.price { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; font-size: 20px; font-stretch: 85%; }
 a.price:hover { background: #ffe14a; }
+.crumbs { font-size: 14px; margin: 0 0 12px; color: var(--muted, #555); }
+.crumbs a { color: inherit; }
+.topics { list-style: none; padding: 0; margin: 0; display: grid; gap: 28px; }
+.topics a { color: var(--ink); text-decoration: none; font-size: 22px; }
+.topics a:hover b { background: #ffe14a; }
+.topics p { margin: 6px 0 0; }
+.topics-short li { margin: 0 0 10px; }
+.sub-hero h1 { font-size: clamp(40px, 6vw, 76px); line-height: 0.98; }
