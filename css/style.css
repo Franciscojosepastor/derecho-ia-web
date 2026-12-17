@@ -200,3 +200,4 @@ a.price:hover { background: #ffe14a; }
 .topics p { margin: 6px 0 0; }
 .topics-short li { margin: 0 0 10px; }
 .sub-hero h1 { font-size: clamp(40px, 6vw, 76px); line-height: 0.98; }
+.brand mark { background: #ffe14a; color: inherit; padding: 0 3px; }

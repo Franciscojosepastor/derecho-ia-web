@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FJ Abogados, Derecho de la IA">
-  <rect width="64" height="64" rx="14" fill="#000"/>
-  <rect x="12" y="40" width="40" height="9" fill="#FFEF5C"/>
-  <text x="32" y="44" text-anchor="middle" font-family="Archivo, 'Arial Narrow', Arial, sans-serif" font-weight="800" font-size="30" fill="#fff" letter-spacing="-1">FJ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Artículo 4">
+  <rect width="64" height="64" rx="14" fill="#141414"/>
+  <rect x="14" y="10" width="36" height="44" fill="#FFE14A"/>
+  <text x="32" y="49" text-anchor="middle" font-family="Archivo, 'Arial Narrow', Arial, sans-serif" font-weight="800" font-size="44" fill="#141414">4</text>
 </svg>
