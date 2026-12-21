@@ -136,3 +136,13 @@ footer{border-top:1px solid var(--line);padding:32px 0;font:13px/1.5 var(--sans)
 @media (prefers-reduced-motion: reduce) { .arti-dock.on .arti-btn, .arti-dock.on .arti-btn img { animation: none; } }
 .btn[hidden], [hidden] { display: none !important; }
 #contacto .hp{display:none!important}
+/* Arti en la portada */
+.hero .split{grid-template-columns:240px minmax(0,1fr) 250px}
+.arti-hero{margin:0;text-align:center}
+.arti-hero img{width:100%;height:auto;display:block;background:radial-gradient(circle at 50% 55%,var(--y) 0 60%,transparent 60.5%)}
+.arti-hero figcaption{font:700 16px var(--sans);margin-top:8px}
+.guia-t{display:flex;gap:24px;align-items:center}
+.arti-guia{width:130px;height:auto;flex:none}
+@media (max-width:1100px){.hero .split{grid-template-columns:200px minmax(0,1fr) 190px}.big{width:200px;height:200px;font-size:190px}}
+@media (max-width:860px){.hero .split{grid-template-columns:minmax(0,1fr)}.arti-hero{width:170px;order:-1;justify-self:end;margin:-10px 0 -150px;position:relative;z-index:1}}
+@media (max-width:700px){.arti-hero{width:130px;margin-bottom:-120px}.arti-guia{width:90px}.guia-t{align-items:flex-start}}
