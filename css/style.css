@@ -257,3 +257,46 @@ a.price:hover { background: #ffe14a; }
 @keyframes artiwave { 0%, 70%, 100% { transform: translateY(2px) rotate(0); } 75% { transform: translateY(2px) rotate(-9deg); } 80% { transform: translateY(2px) rotate(7deg); } 85% { transform: translateY(2px) rotate(-6deg); } 90% { transform: translateY(2px) rotate(4deg); } }
 .arti-dock.on .arti-btn:hover, .arti-dock.on .arti-btn[aria-expanded="true"] { animation: none; }
 @media (prefers-reduced-motion: reduce) { .arti-dock.on .arti-btn, .arti-dock.on .arti-btn img, .arti-tip { animation: none; } }
+
+/* Servicios por etapas */
+.body.wide { max-width: none; }
+.svc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 1.4rem; align-items: start; }
+.svc-step { font-family: var(--sans); font-weight: 700; font-size: 16px; margin: 0 0 12px; display: flex; align-items: center; gap: 10px; }
+.svc-step b { display: inline-flex; width: 30px; height: 30px; align-items: center; justify-content: center; background: #FFE14D; font-weight: 800; }
+.svc { border: 1.5px solid var(--ink); border-radius: 14px; padding: 18px 18px 16px; margin-bottom: 14px; background: var(--paper); }
+.svc h3 { font-family: var(--sans); font-weight: 800; font-stretch: 80%; font-size: 21px; line-height: 1.15; margin: 0 0 6px; }
+.svc p { font-size: 16px; line-height: 1.5; margin: 0 0 12px; }
+.svc-cta { font-family: var(--sans); font-weight: 700; font-size: 15px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.svc-cta:hover { background: #FFE14D; }
+.svc.dark { background: var(--ink); color: var(--paper); }
+.svc.dark .svc-cta { color: #FFE14D; }
+.svc.dark .svc-cta:hover { background: transparent; }
+@media (max-width: 900px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Quién está detrás */
+.who { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 40px; align-items: start; }
+.who-card { border: 1.5px solid var(--ink); border-radius: 16px; padding: 24px; }
+.who-card h2 { font-size: clamp(28px, 3vw, 36px); line-height: 1.05; margin: 0 0 6px; }
+.who-role { font-family: var(--sans); font-weight: 600; margin: 0 0 16px; }
+.who-facts { margin: 0 0 18px; }
+.who-facts div { border-top: 1px solid #ddd; padding: 9px 0; }
+.who-facts dt { font-family: var(--sans); font-size: 13px; font-weight: 700; color: #555; }
+.who-facts dd { margin: 2px 0 0; font-size: 15.5px; line-height: 1.4; }
+.who-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.who-lead { font-size: clamp(21px, 2vw, 25px); line-height: 1.45; margin-top: 0; }
+.who-pillars { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 1.4rem 0 2rem; }
+.who-pillars li { background: #FFE14D; border-radius: 12px; padding: 14px; font-size: 15px; line-height: 1.4; }
+.who-pillars b { display: block; font-family: var(--sans); font-size: 17px; margin-bottom: 4px; }
+.who-h { font-family: var(--sans); font-size: 17px; margin: 0 0 8px; }
+.who-posts { padding-left: 1.1rem; margin: 0 0 10px; }
+.who-posts li { margin-bottom: 6px; }
+.who-more { font-family: var(--sans); font-weight: 700; color: var(--ink); }
+@media (max-width: 900px) { .who { grid-template-columns: minmax(0, 1fr); } .who-pillars { grid-template-columns: minmax(0, 1fr); } }
+
+/* Arti: se mueve sólo de vez en cuando */
+.arti-dock.on .arti-btn { animation: artihop 9s ease-in-out infinite; }
+.arti-dock.on .arti-btn img { animation: artiwave2 9s ease-in-out infinite; }
+@keyframes artihop { 0%, 12%, 100% { transform: translateY(0); } 4% { transform: translateY(-12px); } 8% { transform: translateY(0); } 10% { transform: translateY(-4px); } }
+@keyframes artiwave2 { 0%, 16%, 100% { transform: translateY(2px) rotate(0); } 3% { transform: translateY(2px) rotate(-10deg); } 6% { transform: translateY(2px) rotate(8deg); } 9% { transform: translateY(2px) rotate(-6deg); } 12% { transform: translateY(2px) rotate(3deg); } }
+@media (prefers-reduced-motion: reduce) { .arti-dock.on .arti-btn, .arti-dock.on .arti-btn img { animation: none; } }
+.btn[hidden], [hidden] { display: none !important; }
