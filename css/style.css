@@ -201,3 +201,24 @@ a.price:hover { background: #ffe14a; }
 .topics-short li { margin: 0 0 10px; }
 .sub-hero h1 { font-size: clamp(40px, 6vw, 76px); line-height: 0.98; }
 .brand mark { background: #ffe14a; color: inherit; padding: 0 3px; }
+
+/* Arti, la mascota */
+.arti { margin: 0; }
+.arti img { display: block; width: 100%; height: auto; }
+.arti figcaption { font-family: var(--sans); font-weight: 700; font-size: 15px; margin-top: .6rem; text-align: center; }
+.hero { position: relative; }
+.arti-hero { position: absolute; right: 0; top: 4.5rem; width: clamp(180px, 20vw, 270px); }
+.arti-hero img, .arti-band img { background: radial-gradient(circle at 50% 55%, #FFE14D 0 62%, transparent 62.5%); }
+.hero .body { padding-right: clamp(0px, 22vw, 300px); }
+.band .page.art { position: relative; }
+.arti-band { position: absolute; right: 24px; bottom: 0; width: clamp(140px, 16vw, 220px); }
+.band .body { padding-right: clamp(0px, 18vw, 250px); }
+.arti-say { font-family: var(--sans); font-weight: 700; color: #FFE14D !important; margin-top: 1.4rem !important; }
+.arti-side { width: 150px; margin-top: .4rem; }
+.arti-side figcaption { font-weight: 500; font-size: 13px; color: var(--muted, #555); text-align: left; }
+@media (max-width: 900px) {
+  .hero .body, .band .body { padding-right: 0; }
+  .arti-hero { position: static; width: 170px; margin: 1.5rem 0 0; order: 3; }
+  .arti-band { position: static; width: 140px; margin-top: 1.5rem; }
+  .arti-side { width: 110px; }
+}
