@@ -244,3 +244,16 @@ a.price:hover { background: #ffe14a; }
 .arti-ok { font: 700 15px var(--sans); background: #161616; color: #FFE14D; border: 0; border-radius: 999px; padding: 9px 18px; cursor: pointer; }
 @media (max-width: 600px) { .arti-btn { width: 68px; height: 68px; } .arti-dock { right: 12px; bottom: 12px; } }
 @media (prefers-reduced-motion: reduce) { .arti-dock { transition: none; } .arti-btn:hover img { transform: none; } }
+
+/* Arti se mueve y avisa */
+.arti-tip { position: relative; max-width: 230px; text-align: left; font: 500 14px/1.35 var(--sans); color: #161616; background: #fff; border: 2px solid #161616; border-radius: 14px; padding: 10px 12px; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.15); margin-right: 14px; animation: tipin .35s ease-out both; }
+.arti-tip b { display: block; font-size: 16px; }
+.arti-tip::after { content: ""; position: absolute; right: 18px; bottom: -9px; width: 14px; height: 14px; background: #fff; border-right: 2px solid #161616; border-bottom: 2px solid #161616; transform: rotate(45deg); }
+.arti-tip[hidden] { display: none; }
+@keyframes tipin { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.arti-dock.on .arti-btn { animation: artibob 3.2s ease-in-out infinite; }
+.arti-dock.on .arti-btn img { transform-origin: 50% 90%; animation: artiwave 6s ease-in-out infinite; }
+@keyframes artibob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes artiwave { 0%, 70%, 100% { transform: translateY(2px) rotate(0); } 75% { transform: translateY(2px) rotate(-9deg); } 80% { transform: translateY(2px) rotate(7deg); } 85% { transform: translateY(2px) rotate(-6deg); } 90% { transform: translateY(2px) rotate(4deg); } }
+.arti-dock.on .arti-btn:hover, .arti-dock.on .arti-btn[aria-expanded="true"] { animation: none; }
+@media (prefers-reduced-motion: reduce) { .arti-dock.on .arti-btn, .arti-dock.on .arti-btn img, .arti-tip { animation: none; } }
