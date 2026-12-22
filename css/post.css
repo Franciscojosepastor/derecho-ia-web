@@ -24,12 +24,19 @@
 .legal h2{font-size:24px;margin:32px 0 10px}
 @media (max-width:700px){.rels,.cards{grid-template-columns:minmax(0,1fr)}.post-cta{flex-direction:column;align-items:flex-start}.post-cta img{width:90px}}
 
-/* Vídeo de Arti por artículo (vertical, como en redes) */
-.post-video{margin:8px 0 36px;display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:24px;align-items:end;max-width:640px}
+/* Vídeo de Arti por artículo: columna izquierda fija mientras se lee */
+.post .w:has(.post-grid){max-width:1080px}
+.post-grid{display:grid;grid-template-columns:260px minmax(0,720px);gap:48px;align-items:start}
+.post-video{position:sticky;top:96px;margin:0}
 .post-video video{width:100%;height:auto;aspect-ratio:9/16;background:#161616;border-radius:14px;display:block}
-.post-video figcaption{font:15px/1.5 var(--sans,system-ui);color:#3a3a3a}
-.post-video figcaption b{display:block;font-size:18px;color:#161616;margin-bottom:8px}
-.post-video .ia{display:inline-block;background:#FFE14D;color:#161616;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;margin-bottom:10px}
+.post-video figcaption{font:14px/1.45 var(--sans,system-ui);color:#3a3a3a;margin-top:12px}
+.post-video figcaption b{display:block;font-size:16px;color:#161616;margin-bottom:8px}
+.post-video .ia{display:inline-block;background:#FFE14D;color:#161616;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;margin-bottom:6px}
 .post-video figcaption a{display:block;color:#161616;font-weight:600;margin-top:6px}
 .card .vid{display:block;font-style:normal;font-size:12px;font-weight:600;margin:6px 0 2px;color:#161616}
-@media (max-width:640px){.post-video{grid-template-columns:1fr}.post-video video{max-width:320px}}
+@media (max-width:1000px){
+ .post-grid{grid-template-columns:minmax(0,1fr);gap:0}
+ .post-video{position:static;display:grid;grid-template-columns:minmax(0,240px) 1fr;gap:20px;align-items:end;margin:0 0 32px}
+ .post-video figcaption{margin:0}
+}
+@media (max-width:560px){.post-video{grid-template-columns:1fr}.post-video video{max-width:300px}}
