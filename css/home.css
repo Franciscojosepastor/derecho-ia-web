@@ -153,3 +153,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;font:13px/1.5 var(--sans)
 #autodiagnostico{padding:64px 0}#autodiagnostico h2{margin-bottom:12px}#autodiagnostico p{margin:0}#autodiagnostico .btn{margin:4px 4px 4px 0}
 .hero .btn{margin:0 4px 10px 0}
 @media (max-width:700px){.big{width:120px;height:120px;font-size:115px}.arti-hero{margin-bottom:-130px}.hero{padding-top:36px}}
+/* Modelo descargable */
+.pol{grid-template-columns:300px minmax(0,1fr);gap:72px}.pol-img{width:100%;height:auto;display:block;border:1.5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transform:rotate(-2deg)}
+.pol .in{margin-top:22px;max-width:620px}.pol .in .consent{margin:10px 0 0}
+.pol-link{border-left:6px solid var(--y);padding:6px 0 6px 16px;margin:32px 0}
+@media (max-width:980px){.pol{grid-template-columns:minmax(0,1fr);gap:34px}.pol-img{width:190px}}

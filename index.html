@@ -32,7 +32,7 @@
     <p class="k">Reglamento europeo de IA · RGPD · Consultoría legal</p>
     <h1>Detrás de tu IA, un abogado.</h1>
     <p class="lead">Consultoría legal en IA y protección de datos para empresas. Revisamos qué herramientas usáis, qué exige la ley y cómo aprovecharlas para optimizar procesos.</p>
-    <p><a class="btn" href="#contacto">Pedir diagnóstico</a> <a class="btn ghost" href="autodiagnostico.html">Hacer el autodiagnóstico</a></p>
+    <p><a class="btn" href="#contacto">Pedir diagnóstico</a> <a class="btn ghost" href="#guia">Descargar política de IA</a></p>
   </div>
   <figure class="arti-hero"><img src="img/arti-saluda.svg" width="330" height="375" alt="Arti, el robot con toga de Artículo 4, saluda"><figcaption>Hola, soy Arti.</figcaption></figure>
 </div></section>
@@ -48,14 +48,19 @@
   <p><a class="btn" href="autodiagnostico.html">Empezar el autodiagnóstico</a> <a class="btn ghost" href="autodiagnostico.html#calendario">Ver el calendario</a></p>
 </div></section>
 
-<section class="lead-band" id="guia" aria-labelledby="h-guia"><div class="w two">
-  <div class="guia-t"><img class="arti-guia" src="img/arti-reglamento.svg" width="330" height="375" alt="Arti sostiene el Reglamento de IA"><div><h2 id="h-guia">Qué exige el Reglamento de IA a tu empresa</h2><p>Guía gratuita de 14 páginas: obligaciones, fechas y una lista para comprobar en media hora si cumplís.</p></div></div>
-  <form class="in" action="https://reclamacionesadministrativas.com/articulo4.php" method="POST">
-    <input type="hidden" name="tipo" value="guia"><input class="hp" type="text" name="web_empresa" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label class="sr" for="guia-email">Correo de empresa</label>
-    <div class="row"><input id="guia-email" type="email" name="email" placeholder="Tu correo de empresa" autocomplete="email" required><button class="btn" type="submit">Enviármela</button></div>
-    <label class="consent"><input type="checkbox" name="privacidad" required><span>Acepto la <a href="privacidad.html">política de privacidad</a>. Un correo al mes con novedades; te das de baja con un clic.</span></label>
-  </form>
+<section class="lead-band" id="guia" aria-labelledby="h-guia"><div class="w two pol">
+  <img class="pol-img" src="img/politica-muestra.webp" width="420" height="594" loading="lazy" alt="Primera página del modelo de política de uso de IA, con los huecos por rellenar en amarillo">
+  <div>
+    <h2 id="h-guia">Tu política de uso de IA, lista para rellenar</h2>
+    <p>Dos páginas en Word, redactadas por un abogado. Rellenas los huecos en amarillo, la apruebas y tu equipo ya sabe qué puede hacer con ChatGPT y qué no.</p>
+    <form class="in" action="https://reclamacionesadministrativas.com/articulo4.php" method="POST">
+      <input type="hidden" name="tipo" value="guia"><input class="hp" type="text" name="web_empresa" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="sr" for="guia-email">Correo de empresa</label>
+      <div class="row"><input id="guia-email" type="email" name="email" placeholder="Tu correo de empresa" autocomplete="email" required><button class="btn" type="submit">Descargar gratis</button></div>
+      <label class="consent"><input type="checkbox" name="privacidad" required><span>Acepto la <a href="privacidad.html">política de privacidad</a>.</span></label>
+      <label class="consent"><input type="checkbox" name="novedades" value="1"><span>Quiero también un correo al mes con novedades (opcional).</span></label>
+    </form>
+  </div>
 </div></section>
 
 <section class="grey" id="metodo" aria-labelledby="h-met"><div class="w">
