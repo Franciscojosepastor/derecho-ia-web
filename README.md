@@ -13,8 +13,7 @@ Web estática (HTML y CSS, sin dependencias ni compilación) lista para publicar
 
 | Dónde | Qué |
 | --- | --- |
-| `index.html` | `TU_ID_FORMSPREE` por el identificador de tu formulario (crea uno gratis en formspree.io; plan gratuito de 50 mensajes al mes) |
-| `aviso-legal.html`, `privacidad.html` | `[NIF]`, `[domicilio]`, `[correo de contacto]` y la garantía de transferencia de Formspree |
+| `index.html` | Los formularios llegan a `reclamacionesadministrativas.com/articulo4.php`, que los guarda en el CRM. Si cambia el dominio de esta web, actualiza `A4_WEB` y `A4_ORIGENES` en ese archivo |
 | `robots.txt`, `sitemap.xml` | `TU-DOMINIO` por tu dirección final |
 
 ## Dominio propio (opcional)

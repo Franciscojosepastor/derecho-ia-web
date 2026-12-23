@@ -1,0 +1,14 @@
+# Artículo 4
+
+> Artículo 4: consultoría legal en IA y protección de datos para empresas. Diagnóstico, políticas de uso, contratos y formación, con un abogado detrás.
+
+Artículo 4 es la consultoría legal de Francisco José Pastor Abellán, abogado en Murcia (ICAMUR nº 8138). Une la práctica jurídica con la experiencia en siniestros y gerencia de riesgos. Atención online en toda España.
+
+- [Inicio y contacto](https://franciscojosepastor.github.io/derecho-ia-web/)
+- [Autodiagnóstico de IA y calendario del Reglamento](https://franciscojosepastor.github.io/derecho-ia-web/autodiagnostico.html)
+- [Formación obligatoria en IA (art. 4)](https://franciscojosepastor.github.io/derecho-ia-web/formacion-ia-empresas-articulo-4.html)
+- [Política de uso de ChatGPT](https://franciscojosepastor.github.io/derecho-ia-web/politica-uso-chatgpt-empresas.html)
+- [Aviso de chatbot (art. 50)](https://franciscojosepastor.github.io/derecho-ia-web/chatbot-aviso-ia-articulo-50.html)
+- [Auditoría de IA y RGPD para pymes](https://franciscojosepastor.github.io/derecho-ia-web/auditoria-ia-rgpd-pymes.html)
+- [Delegado de protección de datos externo](https://franciscojosepastor.github.io/derecho-ia-web/delegado-proteccion-datos-externo-murcia.html)
+- [IA en despachos de abogados](https://franciscojosepastor.github.io/derecho-ia-web/ia-despachos-abogados-secreto-profesional.html)
