@@ -55,3 +55,5 @@
 .cal time{font:800 20px/1.2 var(--sans);font-stretch:75%}.cal b{font:700 18px/1.3 var(--sans)}.cal p{margin:4px 0 0;font-size:16.5px;line-height:1.45}
 .cal em{font:600 13px var(--sans);font-style:normal;border:1.5px solid #c9c8c2;border-radius:99px;padding:5px 11px;white-space:nowrap}.cal .ya em{background:var(--y);border-color:var(--y)}
 @media (max-width:700px){.quiz{padding:22px 18px}.cal li{grid-template-columns:minmax(0,1fr) auto;gap:6px 14px}.cal li div{grid-column:1/-1;grid-row:2}}
+
+.post-fuente{margin:36px 0 0;padding:16px 18px;border:1px solid var(--line);font:14px/1.6 var(--sans);color:var(--mute)}.post-fuente p{margin:0 0 .5em;font-size:inherit}.post-fuente p:last-child{margin:0}.post-fuente b{color:var(--ink)}.post-fuente a{color:inherit;text-decoration:underline}
