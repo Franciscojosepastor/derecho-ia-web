@@ -9,7 +9,7 @@
       <p class="arti-hi"><b>¿Hablamos?</b> Soy Arti. Elige cómo prefieres contactar.</p>
       <a class="arti-opt wa" href="${wa}" target="_blank" rel="noopener">WhatsApp<span>Para citas y dudas rápidas</span></a>
       <a class="arti-opt" href="${home}#contacto">Formulario<span>Te respondemos en 24 h laborables</span></a>
-      <a class="arti-opt" href="tel:+34694279410">Llamar · 694 279 410<span>De lunes a viernes, de 19:00 a 21:00</span></a>
+      <a class="arti-opt" href="tel:+34694279410">Llamar · 694 279 410<span>De lunes a viernes, de 14:00 a 16:00 y de 19:00 a 21:00</span></a>
       <p class="arti-fine">No envíes documentos ni datos de terceros por WhatsApp.</p>
     </div>
     <button type="button" class="arti-tip" id="arti-tip" hidden><b>¿Hablamos?</b> Pulsa y elige WhatsApp, formulario o llamada</button>
